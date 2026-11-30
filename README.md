@@ -76,6 +76,12 @@
 <h3>My latest posts</h3>
 <ul>
   <li>
+    <a href="https://juejin.cn/post/7712561672912896027">
+      <b>🔥 2026主流知识库技术对比：RAG、MD+grep、LLM Wiki优劣与落地场景</b>
+    </a>
+    <br/><i>RAG、Markdown + grep、LLM Wiki 三分天下：海量静态问答、轻量笔记、长效知识沉淀按场景选型。</i>
+  </li>
+  <li>
     <a href="https://juejin.cn/post/7694205589761441807">
       <b>🔥 为什么大厂 RAG 从不用纯向量检索？</b>
     </a>

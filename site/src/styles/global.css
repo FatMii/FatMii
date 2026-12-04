@@ -1,0 +1,289 @@
+:root {
+  color-scheme: light;
+  --bg: #f5f5f4;
+  --fg: rgba(0, 0, 0, 0.5);
+  --heading: #000;
+  --line: rgba(0, 0, 0, 0.15);
+  --hover: rgba(0, 0, 0, 0.05);
+  --link-line: rgba(0, 0, 0, 0.15);
+}
+
+html.dark {
+  color-scheme: dark;
+  --bg: #1c1917;
+  --fg: rgba(255, 255, 255, 0.75);
+  --heading: #fff;
+  --line: rgba(255, 255, 255, 0.2);
+  --hover: rgba(255, 255, 255, 0.05);
+  --link-line: rgba(255, 255, 255, 0.3);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-y: scroll;
+}
+
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 1px solid var(--heading);
+  outline-offset: 3px;
+}
+
+.wrap {
+  width: min(640px, calc(100% - 2.5rem));
+  margin: 0 auto;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 50;
+  padding: 1.25rem 0;
+  background: color-mix(in srgb, var(--bg) 75%, transparent);
+  backdrop-filter: blur(8px) saturate(2);
+}
+
+.bar,
+.row,
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+
+.brand,
+h4,
+h5,
+.card-title,
+.now-title {
+  color: var(--heading);
+  font-weight: 600;
+}
+
+.brand,
+.nav a,
+.text-link {
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.nav a,
+.text-link {
+  text-decoration: underline;
+  text-decoration-color: var(--link-line);
+  text-underline-offset: 2px;
+  transition: color 300ms ease;
+}
+
+.nav a:hover,
+.text-link:hover {
+  color: var(--heading);
+}
+
+main {
+  padding: 8rem 0 5rem;
+}
+
+h4 {
+  margin: 0 0 4rem;
+  font-size: 1.25rem;
+}
+
+.sections {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.bio p {
+  margin: 0;
+  font-family: "Palatino Linotype", Palatino, "Songti SC", Georgia, serif;
+  font-size: 1.0625rem;
+  line-height: 1.75;
+}
+
+.bio p + p {
+  margin-top: 1rem;
+}
+
+h5 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.block {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.cards,
+.connect,
+.now {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.card {
+  position: relative;
+  display: block;
+  padding: 0.75rem 2.5rem 0.75rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  text-decoration: none;
+  transition: background 300ms ease, color 300ms ease;
+}
+
+.card:hover {
+  background: var(--hover);
+  color: var(--heading);
+}
+
+.card-desc,
+.now-detail {
+  margin-top: 0.15rem;
+  font-size: 0.875rem;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  right: 0.6rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  transform: translateY(-50%);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.arrow line {
+  transform: translateX(6px) scaleX(0);
+  transform-origin: right;
+  transition: transform 300ms ease;
+}
+
+.arrow polyline {
+  transform: translateX(-4px);
+  transition: transform 300ms ease;
+}
+
+.card:hover .arrow line,
+.card:hover .arrow polyline {
+  transform: none;
+}
+
+.now {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.connect {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.slash {
+  color: var(--fg);
+}
+
+footer {
+  padding: 1.25rem 0 1.5rem;
+  font-size: 0.875rem;
+}
+
+.foot .icp {
+  margin-left: 0.75rem;
+}
+
+.foot .icp a {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 35%, transparent);
+}
+
+.foot .icp a:hover {
+  color: var(--heading);
+}
+
+.themes {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.themes button {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.themes button:hover {
+  color: var(--heading);
+}
+
+.animate {
+  opacity: 0;
+  transform: translateY(0.75rem);
+  transition: opacity 700ms ease, transform 700ms ease;
+}
+
+.animate.show {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .arrow line,
+  .arrow polyline {
+    transform: none;
+  }
+}

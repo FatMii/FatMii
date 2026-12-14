@@ -5,7 +5,7 @@ export const profile = {
   summary: [
     "A frontend and full-stack developer in Shenzhen. The work sits where an interface meets a live system: streams, developer tools, and the surfaces of AI products.",
     "The open-source projects are built to be used, not demonstrated. SSE DevTools Panel makes SSE, EventSource, and NDJSON readable inside Chrome DevTools. Nacos Web Config delivers a whitelisted configuration to the browser over same-origin SSE, read-only, without a redeploy. AI LSP Demo and WebMCP Demo are smaller studies of language servers and Web MCP, small enough to read in an afternoon.",
-    "The essays follow the same problems: hybrid retrieval, streaming Markdown, tables at a hundred thousand rows, and why a lighter banner does not fix LCP. The subject is production behavior, not a tour of an API.",
+    "The essays follow the same problems: why “output JSON only” still fails, hybrid retrieval, streaming Markdown, tables at a hundred thousand rows, and why a lighter banner does not fix LCP. The subject is production behavior, not a tour of an API.",
   ],
   links: [
     { label: "GitHub", href: "https://github.com/FatMii" },
@@ -38,6 +38,11 @@ export const profile = {
     },
   ],
   posts: [
+    {
+      title: "Why “output JSON only” still fails",
+      summary: "The model emits tokens, not objects. Keep output stable with a schema contract, cleanup, constrained decoding, and a retry that includes the error.",
+      href: "https://juejin.cn/post/7716471871487901711",
+    },
     {
       title: "Knowledge bases in 2026: RAG, Markdown plus grep, and LLM Wiki",
       summary: "Where each one fits: large static Q&A, lightweight notes, and knowledge that has to last.",

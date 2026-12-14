@@ -76,6 +76,12 @@
 <h3>My latest posts</h3>
 <ul>
   <li>
+    <a href="https://juejin.cn/post/7716471871487901711">
+      <b>🔥 Prompt 里明明写了 “只输出 JSON” 为什么大模型还是总翻车？</b>
+    </a>
+    <br/><i>Prompt 只是软约束。稳定性要沿调用链路分层：契约、清洗解析、约束解码、本地框架，以及带错误的重试降级。</i>
+  </li>
+  <li>
     <a href="https://juejin.cn/post/7712561672912896027">
       <b>🔥 2026主流知识库技术对比：RAG、MD+grep、LLM Wiki优劣与落地场景</b>
     </a>

@@ -13,6 +13,13 @@ export const profile = {
   ],
   projects: [
     {
+      name: "RAGFlow",
+      description:
+        "Contribution to the agent canvas: drag a line to create the next node, a placeholder that keeps the edge, the UI pass on that flow, and a prompt-editor cursor fix.",
+      href: "https://github.com/infiniflow/ragflow/commits?author=FatMii",
+      tags: ["Contribution"],
+    },
+    {
       name: "Nacos Web Config",
       description: "Whitelisted Nacos configuration, delivered read-only to the browser over HTTP and SSE.",
       href: "https://github.com/FatMii/nacos-web-config",

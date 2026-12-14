@@ -20,16 +20,16 @@ export const profile = {
       tags: ["Contribution"],
     },
     {
-      name: "Nacos Web Config",
-      description: "Whitelisted Nacos configuration, delivered read-only to the browser over HTTP and SSE.",
-      href: "https://github.com/FatMii/nacos-web-config",
-      tags: ["Spring", "SSE"],
-    },
-    {
       name: "SSE DevTools Panel",
       description: "A Chrome DevTools panel for SSE, EventSource, and NDJSON.",
       href: "https://sse.fatmii.com/",
       tags: ["Chrome", "TypeScript"],
+    },
+    {
+      name: "Nacos Web Config",
+      description: "Whitelisted Nacos configuration, delivered read-only to the browser over HTTP and SSE.",
+      href: "https://github.com/FatMii/nacos-web-config",
+      tags: ["Spring", "SSE"],
     },
     {
       name: "AI LSP Demo",

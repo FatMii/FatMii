@@ -39,25 +39,23 @@
 <p>
   <a href="https://github.com/infiniflow/ragflow"><b>RAGFlow</b></a>
   <img alt="Stars" src="https://img.shields.io/github/stars/infiniflow/ragflow?style=flat-square&labelColor=343b41&v=20261214"/>
-  <br/>
-  RAGFlow 贡献者。下面四条都已合入主干。
 </p>
 <ul>
   <li>
     <a href="https://github.com/infiniflow/ragflow/pull/9357"><b>#9357</b></a>
-    从节点拉出连线，拖到一半弹出下一步选项（组件、知识库、输入输出），松手在落点生成节点。原先只能点节点上的「+」。
+    拖连线到一半弹出下一步选项，松手在落点生成节点
   </li>
   <li>
     <a href="https://github.com/infiniflow/ragflow/pull/10141"><b>#10141</b></a>
-    拖线松手后，落点先放一个占位节点，连线接在这个占位节点上，再从旁边的菜单换成具体节点。0.20.1 松手后只有下拉菜单，连线没有落点。
+    松手后先放占位节点，连线接在占位节点上
   </li>
   <li>
     <a href="https://github.com/infiniflow/ragflow/pull/10385"><b>#10385</b></a>
-    按设计稿改这套创建过程：占位节点的样式和文案、下拉菜单挪到占位节点右侧、悬停项 tooltip 的间距、去掉下拉里的粗滚动条、拖出占位节点时高亮当前连线。
+    占位节点样式、下拉菜单移到右侧、去掉粗滚动条、拖拽时高亮连线
   </li>
   <li>
     <a href="https://github.com/infiniflow/ragflow/pull/8511"><b>#8511</b></a>
-    Prompt 编辑器第一次输入时光标不在文字末尾，并且会自动多换一行。变量选择器把内容重写成段落后，把光标移到段落末尾。
+    Prompt 编辑器第一次输入时光标错位，并自动换行
   </li>
 </ul>
 <p>

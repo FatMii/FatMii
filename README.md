@@ -35,6 +35,24 @@
   <img alt="VS Code" src="https://img.shields.io/badge/-VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" />
 </p>
 
+<h3>Contributed to</h3>
+<p>
+  <a href="https://github.com/infiniflow/ragflow"><b>RAGFlow</b></a>
+  <img alt="Stars" src="https://img.shields.io/github/stars/infiniflow/ragflow?style=flat-square&labelColor=343b41&v=20261214"/>
+  <br/>
+  RAGFlow 贡献者。Agent 画布已合入主干：从连线拖出下一个节点、生成过程中保持已有连线、按设计稿调整 Agent 页。
+  <br/>
+  <sub>
+    <a href="https://github.com/infiniflow/ragflow/pull/9357">#9357</a>
+    ·
+    <a href="https://github.com/infiniflow/ragflow/pull/10141">#10141</a>
+    ·
+    <a href="https://github.com/infiniflow/ragflow/pull/10385">#10385</a>
+    ·
+    <a href="https://github.com/infiniflow/ragflow/commits?author=FatMii">全部提交</a>
+  </sub>
+</p>
+
 <h3>Open source projects</h3>
 <table>
   <thead align="center">

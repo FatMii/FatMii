@@ -103,6 +103,12 @@
 <h3>My latest posts</h3>
 <ul>
   <li>
+    <a href="https://juejin.cn/post/7719813835267784755">
+      <b>🔥 Prompt、Context、Harness 之后，Goal Engineering 为什么成了新顶层？</b>
+    </a>
+    <br/><i>Agent 从一次性任务变成持续责任后，先写完成的证据、制衡指标和预算止损，再把反馈写成跨会话还能用的规则。</i>
+  </li>
+  <li>
     <a href="https://juejin.cn/post/7716471871487901711">
       <b>🔥 Prompt 里明明写了 “只输出 JSON” 为什么大模型还是总翻车？</b>
     </a>
